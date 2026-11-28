@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+torch
+torchvision
+Pillow
+segmentation-models-pytorch
+timm
+matplotlib

@@ -22,7 +22,7 @@ over-fire false positives on out-of-domain high-reflectance non-cloud surfaces
 ## Datasets
 - **SPARCS** (Landsat-8 cloud & shadow validation) — USGS, DOI [10.5066/F7FB5146](https://doi.org/10.5066/F7FB5146)
 - **L8 Biome** (Landsat-8 Cloud Cover Assessment) — USGS, DOI [10.5066/F7251GDH](https://doi.org/10.5066/F7251GDH)
-- **38-Cloud** (Mohajerani & Saeedi, 2019) — <38-Cloud dataset link>
+- **38-Cloud** (Mohajerani & Saeedi, 2019) — [SorourMo/38-Cloud-A-Cloud-Segmentation-Dataset](https://github.com/SorourMo/38-Cloud-A-Cloud-Segmentation-Dataset)
 
 ## Experimental data & results (archived)
 Per-seed results, ablations, cross-dataset inference, sensitivity, stratified and

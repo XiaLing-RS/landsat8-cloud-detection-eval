@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite both the dataset and the associated publication."
+type: dataset
+title: "Complete experimental data for cloud detection ablation, cross-dataset generalisation, and Grad-CAM analysis on Landsat-8 imagery"
+license: CC-BY-4.0
+url: "https://doi.org/10.5281/zenodo.22143692"
+doi: "10.5281/zenodo.22143692"
+authors:
+  - given-names: Ling
+    family-names: Xia
+    orcid: "https://orcid.org/0009-0000-8681-669X"
+  - given-names: Xin
+    family-names: Xia
+keywords:
+  - cloud detection
+  - semantic segmentation
+  - Landsat-8
+  - 38-Cloud
+  - SPARCS
+  - L8 Biome
+  - cross-dataset generalisation
+  - CBAM
+  - attention mechanisms
+  - ablation study
+  - Grad-CAM
+  - remote sensing
+  - deep learning
+abstract: >-
+  Complete per-configuration, per-seed experimental data for a twelve-configuration
+  ablation study of encoder-decoder cloud detection on Landsat-8 imagery. Contains 60
+  training histories on 38-Cloud validation, cross-dataset inference on SPARCS (78
+  scenes) and L8 Biome (96 scenes, 26,829 tiles), 7-architecture SOTA comparison,
+  test-set macro/micro sensitivity analysis, Grad-CAM visualisations, and complete
+  Python scripts for reproducibility. Associated with the article published in the
+  International Journal of Remote Sensing (2026).
+preferred-citation:
+  type: article
+  title: "Revisiting decoder-side improvements in Landsat-8 cloud detection: a controlled multi-seed and multi-target cross-dataset evaluation"
+  authors:
+    - given-names: Ling
+      family-names: Xia
+      orcid: "https://orcid.org/0009-0000-8681-669X"
+    - given-names: Xin
+      family-names: Xia
+  journal: "International Journal of Remote Sensing"
+  year: 2026
+  doi: "10.1080/01431161.2026.2753684"
